@@ -88,10 +88,11 @@ Keep experiment outputs and dataset files out of Git. The usage examples intenti
 ## Dataset citation
 
 ```bibtex
-@misc{aptos2019blindness,
-  title = {APTOS 2019 Blindness Detection},
-  year = {2019},
-  howpublished = {Kaggle Competition},
-  url = {https://www.kaggle.com/competitions/aptos2019-blindness-detection}
+@misc{aptos2019,
+    author       = {Karthik and Maggie and Sohier Dane},
+    title        = {{APTOS 2019 Blindness Detection}},
+    year         = {2019},
+    howpublished = {Kaggle Competition Dataset},
+    url          = {https://www.kaggle.com/competitions/aptos2019-blindness-detection}
 }
 ```
